@@ -1,0 +1,11 @@
+date,product,category,units_sold,price,revenue
+2024-01-01,Laptop,Electronics,5,1000,5000
+2024-01-02,Phone,Electronics,10,800,8000
+2024-01-03,Tablet,Electronics,7,600,4200
+2024-01-04,Headphones,Accessories,15,100,1500
+2024-01-05,Laptop,Electronics,3,1000,3000
+2024-01-06,Phone,Electronics,6,800,4800
+2024-01-07,Tablet,Electronics,4,600,2400
+2024-01-08,Headphones,Accessories,10,100,1000
+2024-01-09,Monitor,Electronics,5,300,1500
+2024-01-10,Keyboard,Accessories,12,50,600
